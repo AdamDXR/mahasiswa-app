@@ -1,0 +1,7 @@
+node_modules/
+out/
+dist/
+.env
+mahasiswa.db
+mahasiswa.db-wal
+mahasiswa.db-shm
